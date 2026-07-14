@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004561138222",
+    "project_id": "letschat-7c5c8",
+    "storage_bucket": "letschat-7c5c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004561138222:android:bd060b4cbd3dc7985b15bf",
+        "android_client_info": {
+          "package_name": "com.example.lets_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxGm5WG38N05wyV_FGGpdnXSwT9Or6d3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
